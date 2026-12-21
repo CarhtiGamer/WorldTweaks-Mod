@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "world_tweaks",
+	"version": "${version}",
+	"name": "World Tweaks",
+	"description": "A quality-of-life mod with small tweaks that make playing easier.",
+	"authors": ["carhti"],
+	"contact": {
+		"sources": "https://github.com/carhti/World-Tweaks",
+		"issue-trackers": "https://github.com/carhti/World-Tweaks/issues",
+		"website": "https://modrinth.com/mod/world-tweaks"
+	},
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"gay.carhti.world_tweaks.core.WorldTweaksCore"
+		],
+		"client": [
+			"gay.carhti.world_tweaks.core.WorldTweaksClient"
+		],
+		"modmenu": [
+			"gay.carhti.world_tweaks.config.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"world_tweaks.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.0",
+		"minecraft": ">=26.4",
+		"java": ">=25",
+		"fabric-api": "*",
+		"yet_another_config_lib_v3": "*"
+	},
+	"optional": {
+		"modmenu": "*"
+	}
+}

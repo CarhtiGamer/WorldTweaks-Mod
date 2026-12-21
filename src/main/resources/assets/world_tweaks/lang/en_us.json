@@ -1,0 +1,278 @@
+{
+  // General & Screen headers
+  "key.category.world_tweaks.general": "World Tweaks",
+  "key.world_tweaks.open_config": "Open Config Menu",
+  "tweak.world_tweaks.config.title": "World Tweaks",
+
+  // Tweak UI
+  "tweak.world_tweaks.toggle": "Toggle %s",
+  "tweak.world_tweaks.toggle.description": "Turns this tweak on or off.",
+
+  // Categories
+  "category.world_tweaks.utility": "Utilities",
+  "category.world_tweaks.utility.tooltip": "Handy features that make everyday play smoother.",
+  "category.world_tweaks.survival": "Survival",
+  "category.world_tweaks.survival.tooltip": "Quality-of-life features for building and surviving.",
+  "category.world_tweaks.visual": "Visuality",
+  "category.world_tweaks.visual.tooltip": "Changes to how the game looks and what it shows you.",
+  "category.world_tweaks.world_rules": "World Rules",
+  "category.world_tweaks.world_rules.tooltip": "Changes to how the world itself behaves.",
+
+  // Tweaks
+  // --- Utility ---
+  // Mace Attack
+  "tweak.world_tweaks.mace_attack.name": "Mace Attack",
+  "tweak.world_tweaks.mace_attack.description": "Switches to your mace when you attack, so its enchantments apply while the attack stats of the weapon you were holding still count.",
+  "setting.world_tweaks.mace_attack.fall_distance.name": "Fall Distance",
+  "setting.world_tweaks.mace_attack.fall_distance.description": "How far you need to fall before a perform a smash attack.",
+  "setting.world_tweaks.mace_attack.swap_back.name": "Swap Back",
+  "setting.world_tweaks.mace_attack.swap_back.description": "Switch back to your previous slot after the hit.",
+  "setting.world_tweaks.mace_attack.sword.name": "Sword",
+  "setting.world_tweaks.mace_attack.sword.description": "Lets the swap trigger while you're holding a sword.",
+  "setting.world_tweaks.mace_attack.axe.name": "Axe",
+  "setting.world_tweaks.mace_attack.axe.description": "Lets the swap trigger while you're holding an axe.",
+  "setting.world_tweaks.mace_attack.enchant_preference.name": "Enchantment Preference",
+  "setting.world_tweaks.mace_attack.enchant_preference.description": "Choose which mace to prefer.",
+  "option.world_tweaks.mace_attack.enchant_preference.auto": "Auto",
+  "option.world_tweaks.mace_attack.enchant_preference.density": "Density",
+  "option.world_tweaks.mace_attack.enchant_preference.breach": "Breach",
+  "option.world_tweaks.mace_attack.enchant_preference.none": "None",
+
+  // Elytra Takeoff
+  "tweak.world_tweaks.elytra_hot_swap.name": "Elytra Takeoff",
+  "tweak.world_tweaks.elytra_hot_swap.description": "Launches you into flight with your Elytra and a firework while you're standing on the ground.",
+  "setting.world_tweaks.elytra_hot_swap.restore_on_land.name": "Restore Chestplate on Land",
+  "setting.world_tweaks.elytra_hot_swap.restore_on_land.description": "Puts your previous chestplate back on when you touch down.",
+
+  // Auto Clutch
+  "tweak.world_tweaks.clutch_ready_swap.name": "Auto Clutch",
+  "tweak.world_tweaks.clutch_ready_swap.description": "Switches to a clutch item just before you land so the fall is cancelled.",
+  "setting.world_tweaks.clutch_ready_swap.silent_clutch.name": "Silent Clutch",
+  "setting.world_tweaks.clutch_ready_swap.silent_clutch.description": "Looks down for the server without moving your camera. When off, you need to be looking down (80 to 90°).",
+  "setting.world_tweaks.clutch_ready_swap.min_fall_distance.name": "Min Fall Distance",
+  "setting.world_tweaks.clutch_ready_swap.min_fall_distance.description": "How far you need to be about to fall, in blocks, before a clutch is triggered.",
+  "setting.world_tweaks.clutch_ready_swap.swap_back.name": "Swap Back",
+  "setting.world_tweaks.clutch_ready_swap.swap_back.description": "Returns to your previous hotbar slot after the clutch or landing.",
+  "setting.world_tweaks.clutch_ready_swap.auto_sneak.name": "Auto Sneak",
+  "setting.world_tweaks.clutch_ready_swap.auto_sneak.description": "Holds Shift from the moment of the swap until the clutch is done.",
+
+  // Auto Tool
+  "tweak.world_tweaks.auto_tool.name": "Auto Tool",
+  "tweak.world_tweaks.auto_tool.description": "Picks the best tool for mining automatically.",
+  "setting.world_tweaks.auto_tool.hotbar_only.name": "Hotbar Only",
+  "setting.world_tweaks.auto_tool.hotbar_only.description": "Only looks for tools in your hotbar. If several tools mine equally fast, the one already in your hotbar wins, no matter its durability.",
+  "setting.world_tweaks.auto_tool.preserve_durability.name": "Preserve Durability",
+  "setting.world_tweaks.auto_tool.preserve_durability.description": "Uses an item that can't wear out when no suitable tool is found.",
+  "setting.world_tweaks.auto_tool.swap_back.name": "Swap Back",
+  "setting.world_tweaks.auto_tool.swap_back.description": "Returns to your previous slot afterwards.",
+  "setting.world_tweaks.auto_tool.enchant_preference.name": "Enchantment Preference",
+  "setting.world_tweaks.auto_tool.enchant_preference.description": "Auto prefers Silk Touch on fragile blocks and Fortune on ores. You can also pick one to use everywhere.",
+  "option.world_tweaks.auto_tool.enchant_preference.auto": "Auto",
+  "option.world_tweaks.auto_tool.enchant_preference.silk_touch": "Silk Touch",
+  "option.world_tweaks.auto_tool.enchant_preference.fortune": "Fortune",
+  "option.world_tweaks.auto_tool.enchant_preference.none": "None",
+  "setting.world_tweaks.auto_tool.must_sneaking.name": "Must Sneaking",
+  "setting.world_tweaks.auto_tool.must_sneaking.description": "Only works while you're holding sneak.",
+  "setting.world_tweaks.auto_tool.durability_check.name": "Durability Check",
+  "setting.world_tweaks.auto_tool.durability_check.description": "Avoids picking tools that are close to breaking.",
+  "setting.world_tweaks.auto_tool.min_durability_percent.name": "Minimum Durability",
+  "setting.world_tweaks.auto_tool.min_durability_percent.description": "Tools below this durability percentage won't be selected.",
+
+  // Safety Threshold
+  "tweak.world_tweaks.safety_threshold.name": "Durability Safety Threshold",
+  "tweak.world_tweaks.safety_threshold.description": "Stops actions that would break an item once its durability gets too low.",
+  "setting.world_tweaks.safety_threshold.threshold.name": "Threshold",
+  "setting.world_tweaks.safety_threshold.threshold.description": "Items are protected once their remaining durability reaches this value or lower.",
+  "setting.world_tweaks.safety_threshold.notify_sound.name": "Notify Sound",
+  "setting.world_tweaks.safety_threshold.notify_sound.description": "Plays a sound when an action is blocked to protect an item.",
+  "setting.world_tweaks.safety_threshold.notify_warning.name": "Notify Warning",
+  "setting.world_tweaks.safety_threshold.notify_warning.description": "Shows a message on screen when your held item drops below the threshold.",
+
+  // Transcending Trident
+  "tweak.world_tweaks.transcending_trident.name": "Transcending Trident",
+  "tweak.world_tweaks.transcending_trident.description": "Lets Riptide work on dry land, not just in water or rain.",
+  "setting.world_tweaks.transcending_trident.ground_check.name": "Ground Check",
+  "setting.world_tweaks.transcending_trident.ground_check.description": "On dry land, Riptide only works while you're standing on the ground, which blocks mid-air launches.",
+  "setting.world_tweaks.transcending_trident.require_water_bucket.name": "Require Water Bucket",
+  "setting.world_tweaks.transcending_trident.require_water_bucket.description": "On dry land, you need a water bucket in either hand alongside the trident to use Riptide.",
+  "setting.world_tweaks.transcending_trident.riptide_power.name": "Riptide Power",
+  "setting.world_tweaks.transcending_trident.riptide_power.description": "Scales how fast Riptide launches you. 1.0 is vanilla, and higher values take you further.",
+
+  // --- Survival ---
+  // Auto Fishing
+  "tweak.world_tweaks.auto_fishing.name": "Auto Fishing",
+  "tweak.world_tweaks.auto_fishing.description": "Reels in fish for you as soon as they bite.",
+  "setting.world_tweaks.auto_fishing.recast_delay.name": "Recast Delay",
+  "setting.world_tweaks.auto_fishing.recast_delay.description": "How long to wait, in milliseconds, between reeling in and casting again.",
+  "setting.world_tweaks.auto_fishing.open_water_detection.name": "Open Water Detection",
+  "setting.world_tweaks.auto_fishing.open_water_detection.description": "Checks whether you're fishing in open water, where treasure can be caught.",
+
+  // Instant Boat Pickup
+  "tweak.world_tweaks.instant_boat_pickup.name": "Instant Boat Pickup",
+  "tweak.world_tweaks.instant_boat_pickup.description": "Getting out of an empty boat picks it up right away.",
+
+  // Fast Mining
+  "tweak.world_tweaks.fast_mining.name": "Fast Mining",
+  "tweak.world_tweaks.fast_mining.description": "Shortens or removes the wait between breaking blocks.",
+  "setting.world_tweaks.fast_mining.global_mining_delay.name": "Global Mining Delay",
+  "setting.world_tweaks.fast_mining.global_mining_delay.description": "The longest wait, in ticks, between blocks. 0 means no delay and 5 is vanilla.",
+  "setting.world_tweaks.fast_mining.flight_mining_penalty.name": "Flight Mining Penalty",
+  "setting.world_tweaks.fast_mining.flight_mining_penalty.description": "Keeps vanilla's 5x mining slowdown while you're airborne. Turn it off to mine at full speed in flight.",
+
+  // Remote Fishing Rod
+  "tweak.world_tweaks.remote_fishing_rod.name": "Remote Fishing Rod",
+  "tweak.world_tweaks.remote_fishing_rod.description": "Link a fishing rod to a pressure plate to trigger it from afar.",
+  "setting.world_tweaks.remote_fishing_rod.chunk_loading_duration.name": "Chunk Loading Duration",
+  "setting.world_tweaks.remote_fishing_rod.chunk_loading_duration.description": "How many ticks the linked chunk stays loaded after it's triggered.",
+  "setting.world_tweaks.remote_fishing_rod.chunk_loading_type.name": "Chunk Loading Type",
+  "setting.world_tweaks.remote_fishing_rod.chunk_loading_type.description": "Loaded runs blocks and entities. Lazy runs only blocks and redstone.",
+  "setting.world_tweaks.remote_fishing_rod.pulse_duration.name": "Pulse Duration",
+  "setting.world_tweaks.remote_fishing_rod.pulse_duration.description": "How many ticks the linked pressure plate stays pressed.",
+
+  // Remote Totem
+  "tweak.world_tweaks.remote_totem.name": "Remote Totem",
+  "tweak.world_tweaks.remote_totem.description": "Link a Totem of Undying to a pressure plate to trigger it from afar.",
+  "setting.world_tweaks.remote_totem.chunk_loading_duration.name": "Chunk Loading Duration",
+  "setting.world_tweaks.remote_totem.chunk_loading_duration.description": "How many ticks the linked chunk stays loaded after the totem pops.",
+  "setting.world_tweaks.remote_totem.chunk_loading_type.name": "Chunk Loading Type",
+  "setting.world_tweaks.remote_totem.chunk_loading_type.description": "Loaded runs blocks and entities. Lazy runs only blocks and redstone.",
+  "setting.world_tweaks.remote_totem.pulse_duration.name": "Pulse Duration",
+  "setting.world_tweaks.remote_totem.pulse_duration.description": "How many ticks the linked pressure plate stays pressed.",
+
+  // Remote Plate (shared options)
+  "option.world_tweaks.remote_plate.chunk_loading_type.loaded": "Loaded",
+  "option.world_tweaks.remote_plate.chunk_loading_type.lazy": "Lazy",
+
+  // Carry On
+  "tweak.world_tweaks.carry_on.name": "Carry On",
+  "tweak.world_tweaks.carry_on.description": "Pick up mobs, carry them over your head, and set them down anywhere.",
+  "setting.world_tweaks.carry_on.villagers.name": "Villagers",
+  "setting.world_tweaks.carry_on.villagers.description": "Lets you pick up Villagers and Wandering Traders.",
+  "setting.world_tweaks.carry_on.passive_mobs.name": "Passive Mobs",
+  "setting.world_tweaks.carry_on.passive_mobs.description": "Lets you pick up passive mobs like farm animals and pets.",
+  "setting.world_tweaks.carry_on.neutral_mobs.name": "Neutral Mobs",
+  "setting.world_tweaks.carry_on.neutral_mobs.description": "Lets you pick up neutral mobs like wolves, iron golems and endermen.",
+  "setting.world_tweaks.carry_on.hostile_mobs.name": "Hostile Mobs",
+  "setting.world_tweaks.carry_on.hostile_mobs.description": "Lets you pick up hostile mobs like zombies and creepers.",
+
+  // No Jump Delay
+  "tweak.world_tweaks.no_jump_delay.name": "No Jump Delay",
+  "tweak.world_tweaks.no_jump_delay.description": "Removes the pause between jumps.",
+
+  // Auto Harvesting
+  "tweak.world_tweaks.auto_harvesting.name": "Auto Harvesting",
+  "tweak.world_tweaks.auto_harvesting.description": "Right-click a fully grown crop with a hoe to harvest it, replant it, and drop the rest.",
+  "setting.world_tweaks.auto_harvesting.radius.name": "Radius",
+  "setting.world_tweaks.auto_harvesting.radius.description": "How wide an area gets harvested with a single click.",
+  "option.world_tweaks.auto_harvesting.radius.1x1": "1x1",
+  "option.world_tweaks.auto_harvesting.radius.3x3": "3x3",
+  "option.world_tweaks.auto_harvesting.radius.5x5": "5x5",
+  "option.world_tweaks.auto_harvesting.radius.7x7": "7x7",
+  "option.world_tweaks.auto_harvesting.radius.9x9": "9x9",
+  "setting.world_tweaks.auto_harvesting.same_crop_type.name": "Same Crop Type",
+  "setting.world_tweaks.auto_harvesting.same_crop_type.description": "Only harvests crops of the same type as the one you clicked.",
+  "setting.world_tweaks.auto_harvesting.fortune.name": "Fortune",
+  "setting.world_tweaks.auto_harvesting.fortune.description": "Works with the Fortune enchantment.",
+  "setting.world_tweaks.auto_harvesting.unbreaking.name": "Unbreaking",
+  "setting.world_tweaks.auto_harvesting.unbreaking.description": "Works with the Unbreaking enchantment.",
+
+  // --- World Rules ---
+  // Anti Trampled
+  "tweak.world_tweaks.anti_trampled.name": "Anti Trampled",
+  "tweak.world_tweaks.anti_trampled.description": "Stops farmland from turning into dirt when it's walked on.",
+
+  // Fireproof Armor Stand
+  "tweak.world_tweaks.fireproof_armor_stand.name": "Fireproof Armor Stand",
+  "tweak.world_tweaks.fireproof_armor_stand.description": "Armor Stands no longer burn in fire or lava.",
+
+  // No Slime Chunk
+  "tweak.world_tweaks.no_slime_chunk.name": "No Slime Chunk",
+  "tweak.world_tweaks.no_slime_chunk.description": "Stops slimes from spawning underground in slime chunks.",
+
+  // No Animal Tempt Delay
+  "tweak.world_tweaks.no_animal_tempt_delay.name": "No Animal Tempt Delay",
+  "tweak.world_tweaks.no_animal_tempt_delay.description": "Removes the cooldown before animals are drawn to food in your hand.",
+
+  // Optimized Halls
+  "tweak.world_tweaks.optimized_halls.name": "Optimized Halls",
+  "tweak.world_tweaks.optimized_halls.description": "Turns off villager pathfinding to cut down on lag.",
+  "setting.world_tweaks.optimized_halls.mode.name": "Mode",
+  "setting.world_tweaks.optimized_halls.mode.description": "Always affects every villager. Stand on Carpet only affects villagers standing on carpet.",
+  "option.world_tweaks.optimized_halls.mode.always": "Always",
+  "option.world_tweaks.optimized_halls.mode.stand_on_carpet": "Stand on Carpet",
+  "setting.world_tweaks.optimized_halls.disable_pathfinding.name": "Disable Pathfinding",
+  "setting.world_tweaks.optimized_halls.disable_pathfinding.description": "Stops affected villagers (based on Mode) from working out new paths or walking to targets.",
+  "setting.world_tweaks.optimized_halls.villager_ticking.name": "Villager Ticking",
+  "setting.world_tweaks.optimized_halls.villager_ticking.description": "How often villagers think, in game ticks. A value of 5 means once every 5 ticks. Higher values use less CPU.",
+
+  // Better Beacon
+  "tweak.world_tweaks.better_beacon.name": "Better Beacon",
+  "tweak.world_tweaks.better_beacon.description": "Extends how far beacon effects reach.",
+  "setting.world_tweaks.better_beacon.base_range.name": "Base Range",
+  "setting.world_tweaks.better_beacon.base_range.description": "Effect range in blocks for a level 1 beacon (vanilla: 20).",
+  "setting.world_tweaks.better_beacon.per_level_range.name": "Per Level Range",
+  "setting.world_tweaks.better_beacon.per_level_range.description": "Extra blocks of range for each beacon level above 1 (vanilla: 10).",
+  "setting.world_tweaks.better_beacon.height_expanded.name": "Height Expanded",
+  "setting.world_tweaks.better_beacon.height_expanded.description": "Stretches the effect area down to the bottom of the world.",
+
+  // Deepslate Tweaks
+  "tweak.world_tweaks.deepslate_tweaks.name": "Deepslate Tweaks",
+  "tweak.world_tweaks.deepslate_tweaks.description": "Makes Deepslate and its variants as quick to mine as Stone.",
+  "setting.world_tweaks.deepslate_tweaks.soft_deepslate.name": "Soft Deepslate",
+  "setting.world_tweaks.deepslate_tweaks.soft_deepslate.description": "Gives Deepslate and Cobbled Deepslate the same hardness as Stone and Cobblestone.",
+  "setting.world_tweaks.deepslate_tweaks.soft_deepslate_variants.name": "Soft Deepslate Variants",
+  "setting.world_tweaks.deepslate_tweaks.soft_deepslate_variants.description": "Gives Deepslate-family blocks the same hardness as their Stone counterparts.",
+  "setting.world_tweaks.deepslate_tweaks.soft_deepslate_ores.name": "Soft Deepslate Ores",
+  "setting.world_tweaks.deepslate_tweaks.soft_deepslate_ores.description": "Gives Deepslate ores the same hardness as Stone ores.",
+
+  // Flowers Tweak
+  "tweak.world_tweaks.flowers.name": "Flowers Tweak",
+  "tweak.world_tweaks.flowers.description": "Lets you bonemeal small flowers and multiply what they drop.",
+  "setting.world_tweaks.flowers.multiplier.name": "Multiplier",
+  "setting.world_tweaks.flowers.multiplier.description": "Multiplies the flowers you get from bonemealing. The default of 1 is vanilla.",
+
+  // Rusting Copper
+  "tweak.world_tweaks.rusting_copper.name": "Rusting Copper Manually",
+  "tweak.world_tweaks.rusting_copper.description": "Shift + right-click unwaxed copper with a flint and steel to move it to the next oxidation stage.",
+  "setting.world_tweaks.rusting_copper.durability.name": "Durability",
+  "setting.world_tweaks.rusting_copper.durability.description": "Controls whether flint and steel consumes durability when rusting copper. Default is true.",
+
+  // --- Visuality ---
+  // Durability Tooltip
+  "tweak.world_tweaks.durability_tooltip.name": "Durability Tooltip",
+  "tweak.world_tweaks.durability_tooltip.description": "Shows an item's durability in its tooltip.",
+  "tooltip.world_tweaks.durability.label": "Durability: ",
+  "setting.world_tweaks.durability_tooltip.style.name": "Style",
+  "setting.world_tweaks.durability_tooltip.style.description": "Choose how durability appears in item tooltips.",
+  "option.world_tweaks.durability_tooltip.style.number": "Number",
+  "option.world_tweaks.durability_tooltip.style.percents": "Percents",
+  "option.world_tweaks.durability_tooltip.style.bar": "Bar",
+  "setting.world_tweaks.durability_tooltip.damaged_compare.name": "Damaged Compare",
+  "setting.world_tweaks.durability_tooltip.damaged_compare.description": "Adds '/ <max durability>' after the current durability value.",
+  "setting.world_tweaks.durability_tooltip.always_show.name": "Always Show",
+  "setting.world_tweaks.durability_tooltip.always_show.description": "Shows durability even on items that aren't damaged.",
+
+  // Longer Chat History
+  "tweak.world_tweaks.longer_chat_history.name": "Longer Chat History",
+  "tweak.world_tweaks.longer_chat_history.description": "Keeps more of your chat messages.",
+  "setting.world_tweaks.longer_chat_history.maximum_length.name": "Maximum Length",
+  "setting.world_tweaks.longer_chat_history.maximum_length.description": "How many messages are kept in your chat history.",
+  "setting.world_tweaks.longer_chat_history.persistent_history.name": "Persistent History",
+  "setting.world_tweaks.longer_chat_history.persistent_history.description": "Keeps your chat history when you leave a world and saves it to chat_history.txt.",
+
+  // Third-person Nametag
+  "tweak.world_tweaks.third_person_nametag.name": "Third-person Nametag",
+  "tweak.world_tweaks.third_person_nametag.description": "Shows your own nametag in third-person view.",
+
+  // Allow GUI in Nether Portal
+  "tweak.world_tweaks.allow_gui_portal.name": "Allow GUI in Nether Portal",
+  "tweak.world_tweaks.allow_gui_portal.description": "Lets you open your inventory or containers while standing in a Nether Portal.",
+
+  // Messages & Commands
+  "message.world_tweaks.auto_fishing.not_open_water": "You're not fishing in open water!",
+  "message.world_tweaks.safety_threshold.low": "Your %s is low on durability!",
+  "message.world_tweaks.remote_plate.linked": "Linked your %s to the signal at %s, %s, %s",
+  "message.world_tweaks.remote_plate.triggered": "Signal sent!",
+  "message.world_tweaks.remote_plate.missing": "Couldn't send the signal.",
+  "command.world_tweaks.opened_config": "Opened the World Tweaks config menu."
+}
