@@ -5,6 +5,7 @@
 	"name": "World Tweaks",
 	"description": "A quality-of-life mod with small tweaks that make playing easier.",
 	"authors": ["carhti"],
+	"icon": "icon.png",
 	"contact": {
 		"sources": "https://github.com/carhti/World-Tweaks",
 		"issue-trackers": "https://github.com/carhti/World-Tweaks/issues",
