@@ -193,40 +193,51 @@ public final class MaceAttackTweak {
     }
 
     /**
-     * Single-pass search for best mace slot using priority scoring.
-     * A mace that does not match the preference scores 0 and is never swapped to, so AUTO
+     * Single-pass search for best mace slot using tier + enchantment-level scoring.
+     * A mace that does not match the preference has tier 0 and is never swapped to, so AUTO
      * while not falling requires a Breach mace in the hotbar.
-     * Priority: DENSITY (3) > BREACH (2) > any mace while falling (1); NONE matches any mace.
+     * Tiers: DENSITY (3) > BREACH (2) > any mace while falling (1); NONE matches any mace (1).
+     * Within the same tier, the mace with the higher level of the preferred enchantment wins.
      */
     private static int findBestMaceSlot(Minecraft mc, Inventory inventory, TweakRegistry.MaceEnchantmentPreference pref, boolean isFalling) {
         ensureHoldersInitialized(mc);
         int hotbarSize = Inventory.getSelectionSize();
 
         int bestSlot = NO_SWAP;
-        int bestScore = 0; // 0 = mace without the preferred enchantment: no swap at all
+        int bestTier = 0; // 0 = mace without the preferred enchantment: no swap at all
+        int bestLevel = 0;
 
         for (int slot = 0; slot < hotbarSize; slot++) {
             ItemStack stack = inventory.getItem(slot);
             // Direct item reference comparison is faster than stack.is(Items.MACE)
             if (stack.getItem() != Items.MACE) continue;
 
-            int score = 0;
-            boolean hasDensity = EnchantmentHelper.getItemEnchantmentLevel(DENSITY_HOLDER, stack) > 0;
-            boolean hasBreach = EnchantmentHelper.getItemEnchantmentLevel(BREACH_HOLDER, stack) > 0;
+            int densityLevel = EnchantmentHelper.getItemEnchantmentLevel(DENSITY_HOLDER, stack);
+            int breachLevel = EnchantmentHelper.getItemEnchantmentLevel(BREACH_HOLDER, stack);
 
+            int tier = 0;
+            int level = 0;
             switch (pref) {
-                case NONE -> score = 1;
+                case NONE -> tier = 1;
                 case DENSITY -> {
-                    if (hasDensity) score = 3;
-                    else if (isFalling) score = 1; // fallback only when falling
+                    if (densityLevel > 0) {
+                        tier = 3;
+                        level = densityLevel;
+                    } else if (isFalling) {
+                        tier = 1; // fallback only when falling
+                    }
                 }
                 case BREACH -> {
-                    if (hasBreach) score = 2;
+                    if (breachLevel > 0) {
+                        tier = 2;
+                        level = breachLevel;
+                    }
                 }
             }
 
-            if (score > bestScore) {
-                bestScore = score;
+            if (tier > bestTier || (tier == bestTier && level > bestLevel)) {
+                bestTier = tier;
+                bestLevel = level;
                 bestSlot = slot;
             }
         }
