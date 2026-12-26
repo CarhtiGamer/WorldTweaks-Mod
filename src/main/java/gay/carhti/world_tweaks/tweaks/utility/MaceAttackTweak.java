@@ -194,14 +194,16 @@ public final class MaceAttackTweak {
 
     /**
      * Single-pass search for best mace slot using priority scoring.
-     * Priority: DENSITY > BREACH > ANY (for DENSITY+falling fallback)
+     * A mace that does not match the preference scores 0 and is never swapped to, so AUTO
+     * while not falling requires a Breach mace in the hotbar.
+     * Priority: DENSITY (3) > BREACH (2) > any mace while falling (1); NONE matches any mace.
      */
     private static int findBestMaceSlot(Minecraft mc, Inventory inventory, TweakRegistry.MaceEnchantmentPreference pref, boolean isFalling) {
         ensureHoldersInitialized(mc);
         int hotbarSize = Inventory.getSelectionSize();
 
         int bestSlot = NO_SWAP;
-        int bestScore = -1;
+        int bestScore = 0; // 0 = mace without the preferred enchantment: no swap at all
 
         for (int slot = 0; slot < hotbarSize; slot++) {
             ItemStack stack = inventory.getItem(slot);

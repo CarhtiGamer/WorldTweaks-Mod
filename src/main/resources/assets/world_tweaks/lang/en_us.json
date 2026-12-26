@@ -32,7 +32,7 @@
   "setting.world_tweaks.mace_attack.axe.name": "Axe",
   "setting.world_tweaks.mace_attack.axe.description": "Lets the swap trigger while you're holding an axe.",
   "setting.world_tweaks.mace_attack.enchant_preference.name": "Enchantment Preference",
-  "setting.world_tweaks.mace_attack.enchant_preference.description": "Choose which mace to prefer.",
+  "setting.world_tweaks.mace_attack.enchant_preference.description": "Auto prefers Density while you're falling and Breach otherwise. A swap needs a mace with that enchantment in your hotbar; None takes any mace.",
   "option.world_tweaks.mace_attack.enchant_preference.auto": "Auto",
   "option.world_tweaks.mace_attack.enchant_preference.density": "Density",
   "option.world_tweaks.mace_attack.enchant_preference.breach": "Breach",
@@ -87,16 +87,6 @@
   "setting.world_tweaks.safety_threshold.notify_sound.description": "Plays a sound when an action is blocked to protect an item.",
   "setting.world_tweaks.safety_threshold.notify_warning.name": "Notify Warning",
   "setting.world_tweaks.safety_threshold.notify_warning.description": "Shows a message on screen when your held item drops below the threshold.",
-
-  // Transcending Trident
-  "tweak.world_tweaks.transcending_trident.name": "Transcending Trident",
-  "tweak.world_tweaks.transcending_trident.description": "Lets Riptide work on dry land, not just in water or rain.",
-  "setting.world_tweaks.transcending_trident.ground_check.name": "Ground Check",
-  "setting.world_tweaks.transcending_trident.ground_check.description": "On dry land, Riptide only works while you're standing on the ground, which blocks mid-air launches.",
-  "setting.world_tweaks.transcending_trident.require_water_bucket.name": "Require Water Bucket",
-  "setting.world_tweaks.transcending_trident.require_water_bucket.description": "On dry land, you need a water bucket in either hand alongside the trident to use Riptide.",
-  "setting.world_tweaks.transcending_trident.riptide_power.name": "Riptide Power",
-  "setting.world_tweaks.transcending_trident.riptide_power.description": "Scales how fast Riptide launches you. 1.0 is vanilla, and higher values take you further.",
 
   // --- Survival ---
   // Auto Fishing

@@ -128,7 +128,6 @@ public final class TweakRegistry {
     public static Tweak CLUTCH_READY_SWAP;
     public static Tweak AUTO_TOOL;
     public static Tweak SAFETY_THRESHOLD;
-    public static Tweak TRANSCENDING_TRIDENT;
 
     // --- 2. Visual ---
     public static Tweak DURABILITY_TOOLTIP;
@@ -218,11 +217,6 @@ public final class TweakRegistry {
         SAFETY_THRESHOLD.addSetting(intSetting("threshold", 5, 1, 100, 1));
         SAFETY_THRESHOLD.addSetting(boolSetting("notify_sound", true));
         SAFETY_THRESHOLD.addSetting(boolSetting("notify_warning", true));
-
-        TRANSCENDING_TRIDENT = register(new Tweak("transcending_trident", Category.UTILITY, false));
-        TRANSCENDING_TRIDENT.addSetting(boolSetting("ground_check", true));
-        TRANSCENDING_TRIDENT.addSetting(boolSetting("require_water_bucket", true));
-        TRANSCENDING_TRIDENT.addSetting(doubleSetting("riptide_power", 1.0, 1.0, 20.0));
 
         // --- 2. VISUAL ---
         DURABILITY_TOOLTIP = register(new Tweak("durability_tooltip", Category.VISUAL, false));

@@ -5,14 +5,12 @@ import gay.carhti.world_tweaks.tweaks.survival.AutoHarvestingTweak;
 import gay.carhti.world_tweaks.tweaks.survival.CarryOnTweak;
 import gay.carhti.world_tweaks.tweaks.survival.RemotePlateManager;
 import gay.carhti.world_tweaks.tweaks.world.RustingCopperTweak;
-import gay.carhti.world_tweaks.tweaks.utility.TranscendingTridentTweak;
 import gay.carhti.world_tweaks.utils.TweakRegistry;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 import net.fabricmc.fabric.api.event.player.UseEntityCallback;
-import net.fabricmc.fabric.api.event.player.UseItemCallback;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.InteractionResult;
 import org.slf4j.Logger;
@@ -57,8 +55,6 @@ public class WorldTweaksCore implements ModInitializer {
         });
 
         UseEntityCallback.EVENT.register(CarryOnTweak::onUseEntity);
-
-        UseItemCallback.EVENT.register(TranscendingTridentTweak::onItemUse);
 
         if (RANDOM.nextInt(1000) == 1) {
             LOGGER.info("Meow :3 ".repeat(100));
