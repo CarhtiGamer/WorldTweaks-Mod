@@ -13,7 +13,7 @@
  
 <p align="center"><a href="https://fabricmc.net/use/"><img src="https://img.shields.io/badge/Minecraft-26.4-62B47A" alt="Minecraft 26.4"></a> <a href="https://fabricmc.net/use/installer/"><img src="https://img.shields.io/badge/Loader-Fabric-DBD0B4" alt="Fabric"></a> <a href="https://adoptium.net/"><img src="https://img.shields.io/badge/Java-25%2B-ED8B00?logo=openjdk&logoColor=white" alt="Java 25+"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow" alt="MIT License"></a></p>
  
-<p align="center"><a href="#-key-features"><img src="https://img.shields.io/badge/Tweaks-26-8A2BE2" alt="26 tweaks"></a> <a href="#-key-features"><img src="https://img.shields.io/badge/Default-All%20Off-555555" alt="All tweaks off by default"></a> <a href="#-how-to-use"><img src="https://img.shields.io/badge/Config-In--game%20%2B%20JSON-1E90FF" alt="In-game and JSON config"></a> <a href="#-how-to-use"><img src="https://img.shields.io/badge/Mod%20Menu-Supported-00AF5C" alt="Mod Menu supported"></a> <a href="#-contributing"><img src="https://img.shields.io/badge/PRs-Welcome-brightgreen" alt="Pull requests welcome"></a> <a href="https://github.com/sponsors/carhti"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=white" alt="Sponsor"></a></p>
+<p align="center"><a href="#-key-features"><img src="https://img.shields.io/badge/Tweaks-27-8A2BE2" alt="27 tweaks"></a> <a href="#-key-features"><img src="https://img.shields.io/badge/Default-All%20Off-555555" alt="All tweaks off by default"></a> <a href="#-how-to-use"><img src="https://img.shields.io/badge/Config-In--game%20%2B%20JSON-1E90FF" alt="In-game and JSON config"></a> <a href="#-how-to-use"><img src="https://img.shields.io/badge/Mod%20Menu-Supported-00AF5C" alt="Mod Menu supported"></a> <a href="#-contributing"><img src="https://img.shields.io/badge/PRs-Welcome-brightgreen" alt="Pull requests welcome"></a> <a href="https://github.com/sponsors/carhti"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=white" alt="Sponsor"></a></p>
  
 <p align="center">
   <a href="#-key-features">✨ Key Features</a> •
@@ -31,7 +31,7 @@
  
 ## ✨ Key Features
  
-26 tweaks, all **off by default**. Turn on only what you want, from an in-game screen or a JSON file.
+27 tweaks, all **off by default**. Turn on only what you want, from an in-game screen or a JSON file.
  
 - 🧰 **Utilities**
   - 🔨 **Mace Attack**: switches to your mace when you attack so its enchantments apply, while the held weapon's attack stats still count.
@@ -63,6 +63,7 @@
   - 🪨 **Deepslate Tweaks**: makes deepslate, cobbled deepslate, their variants, and deepslate ores as quick to mine as stone.
   - 🌸 **Flowers Tweak**: lets you bone meal small flowers and multiplies what they drop.
   - 🟠 **Rusting Copper**: Shift + right-click unwaxed copper with flint and steel to advance its oxidation stage. Durability cost is configurable.
+  - 📦 **Larger Ender Chest**: expands every Ender Chest to 54 slots, the size of a double chest.
  
 > [!NOTE]
 > Some tweaks automate actions or change game rules. Check a server's rules before using them in multiplayer.

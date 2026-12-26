@@ -155,6 +155,7 @@ public final class TweakRegistry {
     public static Tweak DEEPSLATE_TWEAKS;
     public static Tweak FLOWERS;
     public static Tweak RUSTING_COPPER;
+    public static Tweak LARGER_ENDER_CHEST;
 
     private TweakRegistry() {}
 
@@ -294,6 +295,8 @@ public final class TweakRegistry {
 
         RUSTING_COPPER = register(new Tweak("rusting_copper", Category.WORLD_RULES, false));
         RUSTING_COPPER.addSetting(boolSetting("durability", true));
+
+        LARGER_ENDER_CHEST = register(new Tweak("larger_ender_chest", Category.WORLD_RULES, false));
     }
 
     public static Collection<Tweak> all() {

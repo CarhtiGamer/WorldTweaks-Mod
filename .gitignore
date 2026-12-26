@@ -42,5 +42,6 @@ mod_ideas/
 .agents/
 .clinerules/
 
+docs/
 tasks/
 skills-lock.json

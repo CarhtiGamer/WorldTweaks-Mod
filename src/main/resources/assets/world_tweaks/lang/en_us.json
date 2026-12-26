@@ -227,6 +227,10 @@
   "setting.world_tweaks.rusting_copper.durability.name": "Durability",
   "setting.world_tweaks.rusting_copper.durability.description": "Controls whether flint and steel consumes durability when rusting copper. Default is true.",
 
+  // Larger Ender Chest
+  "tweak.world_tweaks.larger_ender_chest.name": "Larger Ender Chest",
+  "tweak.world_tweaks.larger_ender_chest.description": "Expands the Ender Chest to 54 slots, the size of a double chest. Your inventory keeps its old size until you relog.",
+
   // --- Visuality ---
   // Durability Tooltip
   "tweak.world_tweaks.durability_tooltip.name": "Durability Tooltip",
