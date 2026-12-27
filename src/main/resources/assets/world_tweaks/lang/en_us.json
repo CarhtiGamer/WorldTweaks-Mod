@@ -1,7 +1,5 @@
 {
   // General & Screen headers
-  "key.category.world_tweaks.general": "World Tweaks",
-  "key.world_tweaks.open_config": "Open Config Menu",
   "tweak.world_tweaks.config.title": "World Tweaks",
 
   // Tweak UI
@@ -288,6 +286,5 @@
   "message.world_tweaks.safety_threshold.low": "Your %s is low on durability!",
   "message.world_tweaks.remote_plate.linked": "Linked your %s to the signal at %s, %s, %s",
   "message.world_tweaks.remote_plate.triggered": "Signal sent!",
-  "message.world_tweaks.remote_plate.missing": "Couldn't send the signal.",
-  "command.world_tweaks.opened_config": "Opened the World Tweaks config menu."
+  "message.world_tweaks.remote_plate.missing": "Couldn't send the signal."
 }

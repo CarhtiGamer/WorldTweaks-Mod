@@ -91,12 +91,9 @@
  
 | Method | Notes |
 |:-------|:------|
-| `/worldtweaks` | Works without Mod Menu. |
+| Manual JSON | Edit `config/World_Tweaks/tweaks.json` by hand. Unknown tweak IDs are ignored. |
 | Mod Menu | Requires [Mod Menu](https://modrinth.com/mod/modmenu). |
-| **Right Shift** | Default "Open Config" keybind, in singleplayer worlds. |
- 
-You can also edit `config/World_Tweaks/tweaks.json` by hand. Unknown tweak IDs are ignored.
- 
+
 ### 🔨 Building from source
  
 You need JDK 25.
