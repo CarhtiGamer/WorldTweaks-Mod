@@ -9,7 +9,6 @@ import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.network.protocol.game.ServerboundMovePlayerPacket;
-import net.minecraft.tags.FluidTags;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Inventory;
@@ -25,6 +24,7 @@ import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
+import static net.minecraft.world.level.material.Fluids.WATER;
 
 /**
  * Auto Clutch: when falling toward an unsafe surface, automatically places a clutch block
@@ -380,7 +380,7 @@ public final class AutoClutchTweak {
 
     private static boolean isClutchSource(Level level, BlockPos pos) {
         FluidState fluid = level.getFluidState(pos);
-        if (fluid.is(FluidTags.WATER) && fluid.isSource()) {
+        if (fluid.is(WATER) && fluid.isSource()) {
             return true;
         }
         return level.getBlockState(pos).is(Blocks.POWDER_SNOW);
@@ -489,8 +489,8 @@ public final class AutoClutchTweak {
 
     private static boolean isSafeLandingSurface(Level level, BlockPos groundPos) {
         BlockPos abovePos = groundPos.above();
-        if (level.getFluidState(groundPos).is(FluidTags.WATER)
-                || level.getFluidState(abovePos).is(FluidTags.WATER)) {
+        if (level.getFluidState(groundPos).is(WATER)
+                || level.getFluidState(abovePos).is(WATER)) {
             return true;
         }
 
