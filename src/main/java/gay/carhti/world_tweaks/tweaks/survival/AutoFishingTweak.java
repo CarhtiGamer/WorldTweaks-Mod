@@ -12,7 +12,6 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.TextColor;
 import net.minecraft.network.protocol.game.ClientboundSoundPacket;
 import net.minecraft.sounds.SoundEvents;
-import net.minecraft.tags.FluidTags;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.projectile.FishingHook;
@@ -24,6 +23,7 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.phys.Vec3;
+import static net.minecraft.world.level.material.Fluids.WATER;
 
 /**
  * Auto-fishing: detects a fish bite on the player's own bobber and reels it in, then
@@ -251,7 +251,7 @@ public final class AutoFishingTweak {
     }
 
     private static boolean isOpenWater(Level level, BlockPos hookPos) {
-        BlockPos center = level.getFluidState(hookPos).is(FluidTags.WATER) ? hookPos : hookPos.below();
+        BlockPos center = level.getFluidState(hookPos).is(WATER) ? hookPos : hookPos.below();
         OpenWaterType previousLayer = OpenWaterType.INVALID;
         int cx = center.getX();
         int cy = center.getY();
@@ -303,7 +303,7 @@ public final class AutoFishingTweak {
         BlockState state = level.getBlockState(pos);
         if (!state.isAir() && !state.is(Blocks.LILY_PAD)) {
             FluidState fluid = state.getFluidState();
-            return (fluid.is(FluidTags.WATER) && fluid.isSource() && state.getCollisionShape(level, pos).isEmpty())
+            return (fluid.is(WATER) && fluid.isSource() && state.getCollisionShape(level, pos).isEmpty())
                     ? OpenWaterType.INSIDE_WATER
                     : OpenWaterType.INVALID;
         }
