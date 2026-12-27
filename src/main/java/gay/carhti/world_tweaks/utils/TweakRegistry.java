@@ -120,6 +120,23 @@ public final class TweakRegistry {
         }
     }
 
+    public enum RestoreHeartsItem implements Setting.OptionLabel {
+        ENCHANTED_GOLDEN_APPLE("option.world_tweaks.better_hardcore.restore_hearts_item.enchanted_golden_apple"),
+        GOLDEN_APPLE("option.world_tweaks.better_hardcore.restore_hearts_item.golden_apple"),
+        CUSTOM("option.world_tweaks.better_hardcore.restore_hearts_item.custom");
+
+        private final String translationKey;
+
+        RestoreHeartsItem(String translationKey) {
+            this.translationKey = translationKey;
+        }
+
+        @Override
+        public Component displayName() {
+            return Component.translatable(translationKey);
+        }
+    }
+
     private static final Map<String, Tweak> TWEAKS = new LinkedHashMap<>();
 
     // --- 1. Utility ---
@@ -156,6 +173,7 @@ public final class TweakRegistry {
     public static Tweak FLOWERS;
     public static Tweak RUSTING_COPPER;
     public static Tweak LARGER_ENDER_CHEST;
+    public static Tweak BETTER_HARDCORE;
 
     private TweakRegistry() {}
 
@@ -297,6 +315,15 @@ public final class TweakRegistry {
         RUSTING_COPPER.addSetting(boolSetting("durability", true));
 
         LARGER_ENDER_CHEST = register(new Tweak("larger_ender_chest", Category.WORLD_RULES, false));
+
+        BETTER_HARDCORE = register(new Tweak("better_hardcore", Category.WORLD_RULES, false));
+        BETTER_HARDCORE.addSetting(intSetting("max_hearts", 10, 10, 100, 1));
+        BETTER_HARDCORE.addSetting(intSetting("min_hearts", 1, 0, 10, 1));
+        BETTER_HARDCORE.addSetting(boolSetting("restore_hearts", true));
+        BETTER_HARDCORE.addSetting(intSetting("restore_hearts_amount", 1, 1, 10, 1));
+        BETTER_HARDCORE.addSetting(enumSetting("restore_hearts_item", RestoreHeartsItem.ENCHANTED_GOLDEN_APPLE));
+        BETTER_HARDCORE.addSetting(intSetting("max_hearts_lose", 2, 1, 10, 1));
+        BETTER_HARDCORE.addSetting(boolSetting("hardcore_mode_only", true));
     }
 
     public static Collection<Tweak> all() {

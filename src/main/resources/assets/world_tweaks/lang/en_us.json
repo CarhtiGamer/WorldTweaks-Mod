@@ -231,6 +231,27 @@
   "tweak.world_tweaks.larger_ender_chest.name": "Larger Ender Chest",
   "tweak.world_tweaks.larger_ender_chest.description": "Expands the Ender Chest to 54 slots, the size of a double chest. Your inventory keeps its old size until you relog.",
 
+  // Hardcore Improvement
+  "tweak.world_tweaks.better_hardcore.name": "Hardcore Improvement",
+  "tweak.world_tweaks.better_hardcore.description": "Changes max hearts on death and lets you restore them with items.",
+  "setting.world_tweaks.better_hardcore.max_hearts.name": "Max Hearts",
+  "setting.world_tweaks.better_hardcore.max_hearts.description": "Maximum hearts you can have.",
+  "setting.world_tweaks.better_hardcore.min_hearts.name": "Min Hearts",
+  "setting.world_tweaks.better_hardcore.min_hearts.description": "Lowest heart count after death. 0 switches to Spectator.",
+  "setting.world_tweaks.better_hardcore.restore_hearts.name": "Restore Hearts",
+  "setting.world_tweaks.better_hardcore.restore_hearts.description": "Lets items restore lost max hearts.",
+  "setting.world_tweaks.better_hardcore.restore_hearts_amount.name": "Restore Hearts Amount",
+  "setting.world_tweaks.better_hardcore.restore_hearts_amount.description": "Hearts restored per item.",
+  "setting.world_tweaks.better_hardcore.restore_hearts_item.name": "Restore Hearts Item",
+  "setting.world_tweaks.better_hardcore.restore_hearts_item.description": "Item used to restore hearts.",
+  "option.world_tweaks.better_hardcore.restore_hearts_item.enchanted_golden_apple": "Enchanted Golden Apple",
+  "option.world_tweaks.better_hardcore.restore_hearts_item.golden_apple": "Golden Apple",
+  "option.world_tweaks.better_hardcore.restore_hearts_item.custom": "Custom",
+  "setting.world_tweaks.better_hardcore.max_hearts_lose.name": "Max Hearts Lose",
+  "setting.world_tweaks.better_hardcore.max_hearts_lose.description": "Hearts lost on death.",
+  "setting.world_tweaks.better_hardcore.hardcore_mode_only.name": "Hardcore Mode Only",
+  "setting.world_tweaks.better_hardcore.hardcore_mode_only.description": "Only active in Hardcore worlds.",
+
   // --- Visuality ---
   // Durability Tooltip
   "tweak.world_tweaks.durability_tooltip.name": "Durability Tooltip",

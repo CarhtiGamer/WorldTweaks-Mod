@@ -4,19 +4,22 @@ import gay.carhti.world_tweaks.config.ConfigManager;
 import gay.carhti.world_tweaks.tweaks.survival.AutoHarvestingTweak;
 import gay.carhti.world_tweaks.tweaks.survival.CarryOnTweak;
 import gay.carhti.world_tweaks.tweaks.survival.RemotePlateManager;
+import gay.carhti.world_tweaks.tweaks.world.BetterHardcoreTweak;
 import gay.carhti.world_tweaks.tweaks.world.RustingCopperTweak;
 import gay.carhti.world_tweaks.utils.TweakRegistry;
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.entity.event.v1.ServerPlayerEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
+import net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 import net.fabricmc.fabric.api.event.player.UseEntityCallback;
 import net.minecraft.resources.Identifier;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionResult;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-
-import net.minecraft.util.RandomSource;
 
 public class WorldTweaksCore implements ModInitializer {
     public static final String MOD_ID = "world_tweaks";
@@ -52,6 +55,13 @@ public class WorldTweaksCore implements ModInitializer {
         ServerTickEvents.END_SERVER_TICK.register(server -> {
             RemotePlateManager.onServerTick(server);
             CarryOnTweak.onServerTick(server);
+        });
+
+        ServerPlayerEvents.COPY_FROM.register(BetterHardcoreTweak::onPlayerRespawn);
+        ServerLivingEntityEvents.AFTER_DEATH.register((entity, _) -> {
+            if (entity instanceof ServerPlayer serverPlayer) {
+                BetterHardcoreTweak.onPlayerDeath(serverPlayer);
+            }
         });
 
         UseEntityCallback.EVENT.register(CarryOnTweak::onUseEntity);

@@ -17,7 +17,8 @@
 		"server.PlayerEnderChestContainerMixin",
 		"server.SlimeMixin",
 		"server.TemptGoalMixin",
-		"server.VillagerBrainTickMixin"
+		"server.VillagerBrainTickMixin",
+		"server.ItemMixin"
 	],
 	"client": [
 		"client.ChatComponentMixin",
