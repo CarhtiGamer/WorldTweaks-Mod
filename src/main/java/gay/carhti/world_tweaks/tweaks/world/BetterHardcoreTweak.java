@@ -33,6 +33,32 @@ public final class BetterHardcoreTweak {
         return player.level().getServer().isHardcore();
     }
 
+    public static boolean isEliminated(double currentBaseHealth) {
+        Tweak tweak = TweakRegistry.BETTER_HARDCORE;
+        if (tweak == null) {
+            return false;
+        }
+        int minHearts = tweak.getInt("min_hearts", 1);
+        if (minHearts > 0) {
+            return false;
+        }
+        int maxHeartsLose = tweak.getInt("max_hearts_lose", 2);
+        return (currentBaseHealth - (2.0D * maxHeartsLose)) <= 0.0D;
+    }
+
+    public static boolean shouldKeepGameModeOnHardcoreRespawn(ServerPlayer player) {
+        Tweak tweak = TweakRegistry.BETTER_HARDCORE;
+        if (!isEnabled() || tweak == null || !isHardcoreAllowed(player, tweak)) {
+            return false;
+        }
+        AttributeInstance maxHealthAttr = player.getAttribute(Attributes.MAX_HEALTH);
+        if (maxHealthAttr == null) {
+            return false;
+        }
+        int minHearts = tweak.getInt("min_hearts", 1);
+        return minHearts > 0 || maxHealthAttr.getBaseValue() > 0.0D;
+    }
+
 
     public static void onPlayerDeath(ServerPlayer player) {
         Tweak tweak = TweakRegistry.BETTER_HARDCORE;
@@ -56,25 +82,26 @@ public final class BetterHardcoreTweak {
         double currentBase = maxHealthAttr.getBaseValue();
         double nextBase = currentBase - (2.0D * maxHeartsLose);
 
-        if (nextBase < 0.0D || (nextBase == 0.0D && minHearts == 0)) {
-            if (minHearts == 0) {
-                maxHealthAttr.setBaseValue(DEFAULT_MAX_HEALTH);
-                player.setGameMode(GameType.SPECTATOR);
-                return;
-            }
-            nextBase = 2.0D * minHearts;
-        } else {
-            double minHealthPoints = 2.0D * minHearts;
-            if (nextBase < minHealthPoints) {
-                nextBase = minHealthPoints;
-            }
+        if (nextBase <= 0.0D && minHearts == 0) {
+            maxHealthAttr.setBaseValue(DEFAULT_MAX_HEALTH);
+            player.setGameMode(GameType.SPECTATOR);
+            return;
         }
 
-        maxHealthAttr.setBaseValue(nextBase);
+        double minHealthPoints = 2.0D * minHearts;
+        maxHealthAttr.setBaseValue(Math.max(nextBase, minHealthPoints));
     }
 
     public static void onPlayerRespawn(ServerPlayer oldPlayer, ServerPlayer newPlayer, boolean alive) {
-        if (!isEnabled() || alive) {
+        Tweak tweak = TweakRegistry.BETTER_HARDCORE;
+        if (!isEnabled() || alive || tweak == null || !isHardcoreAllowed(newPlayer, tweak)) {
+            return;
+        }
+
+        GameType oldMode = oldPlayer.gameMode.getGameModeForPlayer();
+        if (oldMode == GameType.SPECTATOR) {
+            var server = newPlayer.level().getServer();
+            server.execute(() -> newPlayer.setGameMode(GameType.SPECTATOR));
             return;
         }
 
@@ -85,7 +112,18 @@ public final class BetterHardcoreTweak {
         }
 
         newPlayer.setHealth(newPlayer.getMaxHealth());
+
+        if (oldMode == GameType.SURVIVAL || oldMode == GameType.ADVENTURE) {
+            var server = newPlayer.level().getServer();
+            server.execute(() -> {
+                if (newPlayer.isAlive()) {
+                    newPlayer.setGameMode(oldMode);
+                    newPlayer.setHealth(newPlayer.getMaxHealth());
+                }
+            });
+        }
     }
+
 
     public static void onItemFinishedUsing(ServerPlayer player, ItemStack stack) {
         Tweak tweak = TweakRegistry.BETTER_HARDCORE;

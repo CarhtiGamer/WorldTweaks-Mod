@@ -18,7 +18,8 @@
 		"server.SlimeMixin",
 		"server.TemptGoalMixin",
 		"server.VillagerBrainTickMixin",
-		"server.ItemMixin"
+		"server.ItemMixin",
+		"server.ServerGamePacketListenerImplMixin"
 	],
 	"client": [
 		"client.ChatComponentMixin",
@@ -27,7 +28,8 @@
 		"client.MultiPlayerGameModeMixin",
 		"client.LivingEntityRendererMixin",
 		"client.MinecraftTitleMixin",
-		"client.LocalPlayerMixin"
+		"client.LocalPlayerMixin",
+		"client.DeathScreenMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
