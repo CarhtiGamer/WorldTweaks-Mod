@@ -13,7 +13,7 @@
  
 <p align="center"><a href="https://fabricmc.net/use/"><img src="https://img.shields.io/badge/Minecraft-26.4-62B47A" alt="Minecraft 26.4"></a> <a href="https://fabricmc.net/use/installer/"><img src="https://img.shields.io/badge/Loader-Fabric-DBD0B4" alt="Fabric"></a> <a href="https://adoptium.net/"><img src="https://img.shields.io/badge/Java-25%2B-ED8B00?logo=openjdk&logoColor=white" alt="Java 25+"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow" alt="MIT License"></a></p>
  
-<p align="center"><a href="#-key-features"><img src="https://img.shields.io/badge/Tweaks-27-8A2BE2" alt="27 tweaks"></a> <a href="#-key-features"><img src="https://img.shields.io/badge/Default-All%20Off-555555" alt="All tweaks off by default"></a> <a href="#-how-to-use"><img src="https://img.shields.io/badge/Config-In--game%20%2B%20JSON-1E90FF" alt="In-game and JSON config"></a> <a href="#-how-to-use"><img src="https://img.shields.io/badge/Mod%20Menu-Supported-00AF5C" alt="Mod Menu supported"></a> <a href="#-contributing"><img src="https://img.shields.io/badge/PRs-Welcome-brightgreen" alt="Pull requests welcome"></a> <a href="https://github.com/sponsors/carhti"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=white" alt="Sponsor"></a></p>
+<p align="center"><a href="#-key-features"><img src="https://img.shields.io/badge/Tweaks-28-8A2BE2" alt="28 tweaks"></a> <a href="#-key-features"><img src="https://img.shields.io/badge/Default-All%20Off-555555" alt="All tweaks off by default"></a> <a href="#-how-to-use"><img src="https://img.shields.io/badge/Config-In--game%20%2B%20JSON-1E90FF" alt="In-game and JSON config"></a> <a href="#-how-to-use"><img src="https://img.shields.io/badge/Mod%20Menu-Supported-00AF5C" alt="Mod Menu supported"></a> <a href="#-contributing"><img src="https://img.shields.io/badge/PRs-Welcome-brightgreen" alt="Pull requests welcome"></a> <a href="https://github.com/sponsors/carhti"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=white" alt="Sponsor"></a></p>
  
 <p align="center">
   <a href="#-key-features">✨ Key Features</a> •
@@ -31,7 +31,7 @@
  
 ## ✨ Key Features
  
-27 tweaks, all **off by default**. Turn on only what you want, from an in-game screen or a JSON file.
+28 tweaks, all **off by default**. Turn on only what you want, from an in-game screen or a JSON file.
  
 - 🧰 **Utilities**
   - 🔨 **Mace Attack**: switches to your mace when you attack so its enchantments apply, while the held weapon's attack stats still count.
@@ -64,6 +64,7 @@
   - 🌸 **Flowers Tweak**: lets you bone meal small flowers and multiplies what they drop.
   - 🟠 **Rusting Copper**: Shift + right-click unwaxed copper with flint and steel to advance its oxidation stage. Durability cost is configurable.
   - 📦 **Larger Ender Chest**: expands every Ender Chest to 54 slots, the size of a double chest.
+  - ❤️ **Hardcore Improvement**: adjusts max hearts on death in Survival or Adventure mode (with configurable loss, minimum floor, and optional Spectator elimination when set to 0), restores hearts via Enchanted Golden Apples, Golden Apples, or custom items (`can_restore_hearts`), and supports a Hardcore Mode Only toggle.
  
 > [!NOTE]
 > Some tweaks automate actions or change game rules. Check a server's rules before using them in multiplayer.
@@ -93,53 +94,12 @@
 |:-------|:------|
 | Manual JSON | Edit `config/World_Tweaks/tweaks.json` by hand. Unknown tweak IDs are ignored. |
 | Mod Menu | Requires [Mod Menu](https://modrinth.com/mod/modmenu). |
-
+ 
 ### 🔨 Building from source
  
 You need JDK 25.
  
 ```bash
-git clone https://github.com/carhti/World-Tweaks.git
+git clone [https://github.com/carhti/World-Tweaks.git](https://github.com/carhti/World-Tweaks.git)
 cd World-Tweaks
 ./gradlew build
-```
- 
-The JAR is written to `build/libs/`. To check compilation only, run `./gradlew compileJava`. On Windows Command Prompt, use `gradlew` in place of `./gradlew`.
- 
-## ⬇️ Download
- 
-Get the latest release of World Tweaks from [Modrinth](https://modrinth.com/mod/world-tweaks).
- 
-## 🤝 Contributing
- 
-Bug reports, ideas, and pull requests are welcome.
- 
-- 🐛 **Found a bug?** [Open an issue](https://github.com/carhti/World-Tweaks/issues) with your Minecraft, Fabric Loader, and mod versions, steps to reproduce, and your `latest.log`.
-- 💡 **Have an idea?** Open an issue describing the tweak and why it helps.
-- 🔀 **Sending code?** Fork the repo, create a branch, make sure `./gradlew build` passes, then open a pull request.
- 
-## 💖 Sponsor Me
- 
-World Tweaks is free and MIT licensed. If you enjoy it, you can support its development.
- 
-<p><a href="https://github.com/sponsors/carhti"><img src="https://img.shields.io/badge/Sponsor%20me-on%20GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor me on GitHub"></a></p>
- 
-## 💜 Credits
- 
-World Tweaks is built with:
- 
-- [Fabric Loader](https://fabricmc.net/)
-- [Fabric API](https://modrinth.com/mod/fabric-api)
-- [YetAnotherConfigLib](https://modrinth.com/mod/yacl)
-- [Mod Menu](https://modrinth.com/mod/modmenu) (optional integration)
- 
-## 📄 License
- 
-Released under the [MIT License](LICENSE).
- 
----
- 
-> ⭐ If World Tweaks makes your survival world better, consider giving it a star.
->
-> GitHub [@carhti](https://github.com/carhti) · Mod ID `world_tweaks`
- 
