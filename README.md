@@ -1,3 +1,4 @@
+```markdown
 <h1 align="center">
   <a href="https://modrinth.com/mod/world-tweaks"><img src="https://i.postimg.cc/fT4w72LL/icon.png" alt="World Tweaks logo" width="100"></a>
   <br>
@@ -103,3 +104,44 @@ You need JDK 25.
 git clone [https://github.com/carhti/World-Tweaks.git](https://github.com/carhti/World-Tweaks.git)
 cd World-Tweaks
 ./gradlew build
+```
+ 
+The JAR is written to `build/libs/`. To check compilation only, run `./gradlew compileJava`. On Windows Command Prompt, use `gradlew` in place of `./gradlew`.
+ 
+## ⬇️ Download
+ 
+Get the latest release of World Tweaks from [Modrinth](https://modrinth.com/mod/world-tweaks).
+ 
+## 🤝 Contributing
+ 
+Bug reports, ideas, and pull requests are welcome.
+ 
+- 🐛 **Found a bug?** [Open an issue](https://github.com/carhti/World-Tweaks/issues) with your Minecraft, Fabric Loader, and mod versions, steps to reproduce, and your `latest.log`.
+- 💡 **Have an idea?** Open an issue describing the tweak and why it helps.
+- 🔀 **Sending code?** Fork the repo, create a branch, make sure `./gradlew build` passes, then open a pull request.
+ 
+## 💖 Sponsor Me
+ 
+World Tweaks is free and MIT licensed. If you enjoy it, you can support its development.
+ 
+<p><a href="https://github.com/sponsors/carhti"><img src="https://img.shields.io/badge/Sponsor%20me-on%20GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor me on GitHub"></a></p>
+ 
+## 💜 Credits
+ 
+World Tweaks is built with:
+ 
+- [Fabric Loader](https://fabricmc.net/)
+- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [YetAnotherConfigLib](https://modrinth.com/mod/yacl)
+- [Mod Menu](https://modrinth.com/mod/modmenu) (optional integration)
+ 
+## 📄 License
+ 
+Released under the [MIT License](LICENSE).
+ 
+---
+ 
+> ⭐ If World Tweaks makes your survival world better, consider giving it a star.
+>
+> GitHub [@carhti](https://github.com/carhti) · Mod ID `world_tweaks`
+```[cite: 9]
