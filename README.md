@@ -1,4 +1,3 @@
-```markdown
 <h1 align="center">
   <a href="https://modrinth.com/mod/world-tweaks"><img src="https://i.postimg.cc/fT4w72LL/icon.png" alt="World Tweaks logo" width="100"></a>
   <br>
@@ -144,4 +143,3 @@ Released under the [MIT License](LICENSE).
 > ⭐ If World Tweaks makes your survival world better, consider giving it a star.
 >
 > GitHub [@carhti](https://github.com/carhti) · Mod ID `world_tweaks`
-```[cite: 9]
